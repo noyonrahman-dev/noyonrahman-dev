@@ -3,8 +3,8 @@
 # Hi there, I'm Noyon Rahman! 👋
 
 ![GitHub followers](https://img.shields.io/github/followers/noyonrahman-dev?style=flat-square)
-![Twitter Follow](https://img.shields.io/twitter/follow/noyonrahman?style=flat-square)
-![Linkedin](https://img.shields.io/badge/-noyonrahman-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/noyonalways/)
+![Twitter Follow](https://img.shields.io/twitter/follow/noyonrahman_?style=flat-square)
+![Linkedin](https://img.shields.io/badge/-noyonrahman-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/noyonrahman/)
 ![Portfolio](https://img.shields.io/badge/-noyonrahman.pro.bd-black?style=flat-square&logo=react&logoColor=white&link=https://noyonrahman.pro.bd)
 
 I'm a passionate developer interested in building cool stuff and exploring new technologies.
@@ -21,7 +21,7 @@ I'm a passionate developer interested in building cool stuff and exploring new t
 You can reach me via:
 
 - Email: [hello@noyonrahman.com](mailto:hello@noyonrahman.com)
-- LinkedIn: [linkedin.com/in/noyonrahman](https://www.linkedin.com/in/noyonalways/)
-- Twitter: [@noyonrahman](https://twitter.com/noyonalways)
+- LinkedIn: [linkedin.com/in/noyonrahman](https://www.linkedin.com/in/noyonrahman)
+- Twitter: [@noyonrahman_](https://twitter.com/noyonrahman_)
 
 Let's connect and create something awesome together! 😊
